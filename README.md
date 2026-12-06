@@ -6,9 +6,18 @@
 A self-hosted personal finance server that uses **Claude as its user interface**. It imports bank and credit card statements into a local SQLite database, categorises bookings with deterministic rules, tracks investments and mortgages, and exposes all of it to Claude through the [Model Context Protocol](https://modelcontextprotocol.io) (MCP) behind OAuth 2.1. You ask questions in plain language ("what did we spend on groceries in November?"), and Claude answers by calling typed tools or rendering interactive dashboards inside the chat. The data stays on your own server. Claude only sees what individual tool calls return.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/dashboard-dark.png">
-  <img alt="The finance dashboard rendered inside Claude: monthly cashflow, spending by category, budgets, fixed costs, net worth history with a Monte Carlo forecast, subscriptions, mortgage and accounts" src="docs/dashboard-light.png" width="820">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/dashboard-top-dark.png">
+  <img alt="The finance dashboard inside Claude: key figures for the last month and a monthly cashflow chart" src="docs/dashboard-top-light.png" width="820">
 </picture>
+
+<details>
+<summary><b>Show the full dashboard</b>: spending by category, budgets, fixed costs, net worth forecast, subscriptions, mortgage and accounts</summary>
+<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/dashboard-dark.png">
+  <img alt="The full finance dashboard: monthly cashflow, spending by category, budgets, fixed costs, net worth history with a Monte Carlo forecast, subscriptions, mortgage and accounts" src="docs/dashboard-light.png" width="820">
+</picture>
+</details>
 
 <sub>The dashboard widget as it renders in Claude, shown with simulated data for a made-up household.</sub>
 
